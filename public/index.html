@@ -1,0 +1,178 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Umar Farooq Shaik · Java Backend Developer</title>
+<meta name="description" content="Umar Farooq Shaik, Java backend developer and Codrax Academy co-founder in Hyderabad. Explore Spring Boot projects, engineering decisions, teaching and education.">
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+<header id="top">
+<nav>
+<a class="brand" href="#top"><span>&lt;/&gt;</span>Umar Farooq</a>
+<button id="menu" aria-expanded="false">Menu</button>
+<div class="links">
+<a href="#work">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#about">Journey</a>
+<a href="#teaching">Teaching</a>
+<a href="#contact">Contact</a>
+<a class="btn" href="Umar-Farooq-Shaik.pdf" download>Résumé ↓</a></div></nav></header>
+
+<main>
+<section class="hero">
+
+<div class="tag"><i class="dot"></i>Open to work · Hyderabad, India</div>
+
+<h1>Umar Farooq<span>Shaik.</span></h1>
+
+<div class="role">Java Backend Developer <em>· 2+ years</em></div>
+
+<p>I co-founded <strong>Codrax Academy</strong> during my MCA. Today I build the APIs behind its classrooms and teach developers how to solve problems in Java.</p>
+<div class="badges"><span>Java 21</span><span>Spring Boot</span><span>MySQL</span><span>REST APIs</span></div>
+<div class="buttons">
+<a class="btn primary" href="#work">View projects ↓</a>
+<a class="btn" href="#about">My journey ↓</a></div>
+<div class="socials">
+<a href="https://github.com/Farooq2514" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.3c-3.4.7-4.1-1.5-4.1-1.5-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.3 1.8 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.2 4.4 4.4 0 0 1 .1-3.2s1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2a4.4 4.4 0 0 1 .1 3.2 4.7 4.7 0 0 1 1.3 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.8 1.2.8 2.4v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 0"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/umar-shaik-83a449455/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2 9h4v13H2zM4 2a2.4 2.4 0 1 0 .01 0M9 9h4v1.8c2-3.5 9-3.2 9 3.7V22h-4v-7c0-4-5-4-5 0v7H9Z"/></svg>LinkedIn</a></div>
+<div class="art" aria-hidden="true"><i></i><canvas width="1200" height="1160"></canvas></div></section>
+
+<section class="stats">
+<div><strong>2<b>+</b></strong><span>Years in backend development</span></div>
+<div><strong>133</strong><span>REST API routes</span></div>
+<div><strong>40<b>+</b></strong><span>Automated tests</span></div>
+<div><strong>90<b>+</b></strong><span>Hours teaching</span></div></section>
+
+<section id="work">
+<div class="tag">01 / Engineering projects</div>
+<h2>Selected work<b>.</b></h2>
+
+<article>
+<div><span class="tag">01 · Learning management system</span>
+<h3>Codrax Academy</h3>
+<p>I built <strong>133 REST API routes</strong> for enrollment, scheduling, grading and progress tracking. I developed and tested the Spring Boot backend locally with MySQL. My teammate built the frontend.</p>
+
+<div class="badges"><span>Java 21</span><span>Spring Boot</span><span>Spring Security</span><span>MySQL</span><span>Flyway</span></div>
+
+<a class="text" href="https://codraxacademy.com/">Visit codraxacademy.com ↗</a>
+
+<details><summary>How I protected learning progress</summary>
+<p>A student can click “Complete” twice. I added a unique constraint on the student and lesson IDs so MySQL can store only one completion for that pair. I versioned this change with Flyway.</p></details>
+
+<details><summary>Why a role alone cannot grant access</summary>
+<p>An instructor may teach one batch but have no responsibility for the next. I check session ownership, batch and module assignments before returning a roster. The test suite includes a case where one instructor requests another instructor’s roster.</p></details>
+
+<details><summary>What changes after a password reset?</summary>
+<p>Passwords are hashed with BCrypt. When a password is reset, the backend increments the account’s token version so previously issued JWTs no longer grant access.</p></details></div>
+
+<div class="panel"><span class="tag">Access rules by dashboard</span>
+<div class="buttons" id="roles">
+<button aria-pressed="true">Student</button>
+<button aria-pressed="false">Instructor</button>
+<button aria-pressed="false">Admin</button></div>
+<div aria-live="polite">
+<h4 id="title">Which assignments can I see?</h4>
+<p id="desc">The student needs access to the module. Then the query checks whether the assignment was released to everyone, their batch or them individually.</p>
+<div class="tech" id="route">GET /api/assignments/me</div></div></div></article>
+
+<article>
+<div><span class="tag">02 · Admissions & enquiries</span>
+<h3>Coaching Centre</h3>
+<p>I built APIs for admissions and enquiries, then integrated Gemini so prospective students could ask questions through a chatbot.</p>
+<div class="badges"><span>Spring Boot</span><span>MySQL</span><span>Gemini API</span></div></div>
+<div class="panel">
+<div class="tag">Integration design</div>
+<h3 style="margin-top:16px">How the chatbot works</h3>
+<p>The backend sends a visitor’s question to Gemini and returns the generated reply to the chat window. Admissions and enquiries go through separate APIs.</p></div></article></section>
+
+<section id="skills" class="skills">
+<div class="tag">02 / Technical skills</div>
+<h2>Skills in practice<b>.</b></h2>
+<div class="skillgrid">
+<div class="panel">
+<h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/></svg>Backend & security</h3>
+<div class="badges"><span>Java 21</span><span>Spring Boot</span><span>Spring MVC</span><span>Spring Security</span><span>REST APIs</span><span>JWT</span><span>BCrypt</span></div>
+<p>I combined role checks with session, module and batch assignments to control who can access a class roster.</p></div>
+<div class="panel">
+<h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6a9 4 0 1 0 18 0a9 4 0 1 0-18 0v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0"/></svg>Databases & persistence</h3>
+<div class="badges"><span>SQL</span><span>MySQL</span><span>Spring Data JPA</span><span>Hibernate</span><span>Flyway</span><span>JDBC</span></div>
+<p>I versioned 32 database migrations and added a unique constraint to prevent duplicate lesson completions.</p></div>
+<div class="panel">
+<h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6M10 3v7L4 20q0 1 1 1h14q1 0 1-1l-6-10V3M8 14h8"/></svg>Testing & developer tools</h3>
+<div class="badges"><span>JUnit 5</span><span>Mockito</span><span>MockMvc</span><span>Bruno</span><span>Postman</span><span>Swagger</span><span>Maven</span><span>Git</span><span>GitHub</span><span>IntelliJ IDEA</span></div>
+<p>The 40+ automated tests cover cases including duplicate enrollment, invalid email updates and unauthorized roster access.</p></div>
+<div class="panel">
+<h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 2h8v6H8ZM12 8v5M5 16v-3h14v3M2 16h6v6H2ZM16 16h6v6h-6Z"/></svg>Design & integrations</h3>
+<div class="badges"><span>OOP</span><span>SOLID</span><span>Low-level design</span><span>Design patterns</span><span>DSA</span><span>Gemini API</span><span>SMTP</span></div>
+<p>I separated HTTP requests, business rules and database queries into controllers, services and repositories. I also integrated Gemini into a coaching centre chatbot.</p></div></div></section>
+
+<section id="about">
+
+<div class="tag">03 / Experience & education</div>
+
+<h2>My journey<b>.</b></h2>
+
+<div class="story">
+<aside>
+<h3>Developer, co-founder<br>and instructor.</h3>
+
+<p>I’m Umar, a Java developer based in Hyderabad. My interest in teaching led me to start an online academy with friends. Teaching also gives me a way to think through the software we build.</p>
+
+<p>Take assignment access. A student wants to know what to work on today. Answering that simple question means checking enrollment, module permissions and release rules in the same query.</p>
+
+<a class="text" href="Umar-Farooq-Shaik.pdf" download>Download my résumé ↓</a></aside>
+<ol class="timeline">
+<li><small>Nov 2024 — Present</small>
+<h3>Codrax Academy</h3><strong>Co-Founder & Java Backend Developer</strong>
+<p>I proposed the academy during my MCA and started it with friends. I lead backend design, database changes, API integration and maintenance. We expanded course enrollment into scheduling, attendance, grading and progress tracking.</p></li>
+<li><small>2025 · Business milestone</small>
+<h3>Udyam registration</h3>
+<p>We registered Codrax Academy under Udyam the year after starting the academy.</p></li>
+<li><small>2023 — 2025 · CGPA 8.22 / 10</small>
+<h3>Master of Computer Applications</h3><strong>JNTU Anantapur</strong>
+<p>During my master’s degree, I started applying database design and Java development to the first Codrax workflows.</p></li>
+<li><small>Started 2023 · Technical training</small>
+<h3>Scaler Academy</h3><strong>Software Development Trainee</strong>
+<p>Java, data structures and algorithms, SQL, Spring Boot, object-oriented design and design patterns.</p>
+<div class="badges"><span>Java certification</span><span>SQL certification</span><span>Spring Boot certification</span></div></li>
+<li><small>2020 — 2023 · CGPA 7.88 / 10</small>
+<h3>Bachelor of Science (MSCS)</h3><strong>Yogi Vemana University</strong></li>
+</ol></div></section>
+
+<section id="teaching">
+<div class="tag">04 / Teaching</div>
+<h2>Inside my classroom<b>.</b></h2>
+
+<div class="lesson">
+<div>
+<h3>90+ hours of programming instruction</h3>
+<p>I designed an interview preparation curriculum around practical problems. At Codrax, we combine live online classes with assignments, weekend support and mock assessments.</p>
+
+<div class="badges"><span>Java</span><span>SQL</span><span>Spring Boot</span><span>DSA</span><span>Low-level design</span></div>
+
+<a class="text" href="https://www.youtube.com/@CodraxAcademy">Codrax Academy on YouTube ↗</a></div>
+
+<div class="panel">
+<div class="tag">Sample lesson · SQL</div>
+<h3>Can two clicks create two enrollments?</h3>
+<p>Two requests can both check that a record is missing before either one saves it. Where would you enforce the rule?</p>
+
+<details><summary>Reveal the solution</summary><pre><code>ALTER TABLE course_enrollments
+ADD CONSTRAINT uq_student_course
+UNIQUE (student_id, course_id);</code></pre>
+<p>If each student can enroll only once per course, enforce that rule in MySQL. The second insert fails even when the requests overlap. The API can then return a clear conflict response.</p></details></div></div></section>
+
+<section class="contact" id="contact">
+<div class="tag">05 / Contact</div>
+<h2>Let’s talk backend<b>.</b></h2>
+<p>I’m looking for a Java backend engineering role where I can work on production systems with an experienced team. Based in Hyderabad and open to relocation.</p>
+<a class="btn primary" href="mailto:umarfarooqshaik.dev@gmail.com">umarfarooqshaik.dev@gmail.com ↗</a>
+<div class="socials">
+<a href="https://github.com/Farooq2514" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.3c-3.4.7-4.1-1.5-4.1-1.5-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.3 1.8 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.2 4.4 4.4 0 0 1 .1-3.2s1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2a4.4 4.4 0 0 1 .1 3.2 4.7 4.7 0 0 1 1.3 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.8 1.2.8 2.4v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 0"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/umar-shaik-83a449455/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2 9h4v13H2zM4 2a2.4 2.4 0 1 0 .01 0M9 9h4v1.8c2-3.5 9-3.2 9 3.7V22h-4v-7c0-4-5-4-5 0v7H9Z"/></svg>LinkedIn</a>
+<a href="https://www.facebook.com/profile.php?id=61597844660562" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M14 23V13h3.5l.5-4h-4V6.5c0-1.4.6-2 2-2h2V1h-3c-3.4 0-5.5 2-5.5 5.5V9H6v4h3.5v10Z"/></svg>Facebook</a>
+<a href="https://www.instagram.com/codraxacademy/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8 1H16Q23 1 23 8V16Q23 23 16 23H8Q1 23 1 16V8Q1 1 8 1M8 3Q3 3 3 8V16Q3 21 8 21H16Q21 21 21 16V8Q21 3 16 3ZM12 6a6 6 0 1 0 .01 0M12 8a4 4 0 1 0 .01 0M18 4.7a1.4 1.4 0 1 0 .01 0"/></svg>Instagram</a>
+<a href="https://www.youtube.com/@CodraxAcademy" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4 4Q0 4 0 12T4 20H20Q24 20 24 12T20 4ZM10 8L17 12L10 16Z"/></svg>YouTube</a></div></section></main>
+
+<footer>© Umar Farooq Shaik
+<a href="#top">Back to top ↑</a></footer>
+
+<script src="script.js"></script><script src="editor.js"></script></body></html>
